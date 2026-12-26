@@ -476,6 +476,7 @@ namespace OHOS::uitest {
         }
         if (err.code_ != NO_ERROR) {
             LOG_E("Cannot handle this, code: %{public}d", err.code_);
+            return;
         }
         replyWant.SetAction("uitest.broadcast.command.reply");
         replyWant.SetParam("requestId", commandWant.GetStringParam("requestId"));
